@@ -54,7 +54,7 @@ Score displayed to the lead in-browser
 **1. Clone and install**
 
 ```bash
-git clone https://github.com/AimToB/ai-lead-qualifier
+git clone https://github.com/AimToB/p1-ai-lead-qualifier
 cd p1-ai-lead-qualifier
 pip install -r requirements.txt
 ```
