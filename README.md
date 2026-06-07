@@ -8,12 +8,6 @@ Built as a portfolio demonstration of how I approach AI + automation problems: d
 
 ---
 
-## Demo
-
-> **[Add Loom video link here once recorded]**
-
----
-
 ## The Problem It Solves
 
 Manual lead triage looks like a small task — until you're reviewing 30+ submissions a month. The real cost isn't the time per lead, it's the inconsistency: different team members apply different criteria, high-fit leads sit next to obvious mismatches, and decisions get lost in Slack threads.
